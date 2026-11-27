@@ -87,7 +87,7 @@ export default function Projects({ gh }) {
                                         )}
 
                                         {/* Additional GitHub Live Demo */}
-                                        {live?.homepage && (
+                                        {/* {live?.homepage && (
                                             <a
                                                 className="btn sm ghost"
                                                 href={live.homepage}
@@ -96,7 +96,7 @@ export default function Projects({ gh }) {
                                             >
                                                 Live Demo ↗
                                             </a>
-                                        )}
+                                        )} */}
                                     </div>
 
                                 </motion.div>
