@@ -1,8 +1,8 @@
 
 export const GITHUB_USERNAME = "NavneetSingh-98";
 export const FEATURED=[
- {name:"Banking-System",title:"Banking system",desc:"A console-based banking app in Java that demonstrates object-oriented programming: savings and current accounts, deposits, withdrawals, fund transfers, statements, monthly interest, and custom exception handling.",tags:["Java","OOP","Console app"],url:"https://github.com/NavneetSingh-98/Banking-System"},
- {name:"Portfolio-N",title:"Portfolio website",desc:"A personal portfolio built with React, Tailwind CSS, and Framer Motion, with smooth animations, a custom cursor, and a dark/light mode toggle.",tags:["React","Tailwind CSS","Framer Motion"],url:"https://github.com/NavneetSingh-98/Portfolio-N"}];
+ {name:"Project-Management",title:"Project Management",desc:"A full-stack Project Management Web Application designed to simplify project planning, team collaboration, task management, and workspace organization The platform allows users to create and manage workspaces, organize projects, assign tasks to team members, track project progress, and collaborate efficiently through a centralized dashboard..",tags:["React","Express","Clerk","Inngest","Neon", "Nodemailer"],url:"https://github.com/NavneetSingh-98/Project-Management-",  liveUrl:"https://project-management-8x85.vercel.app/"},
+ {name:"Banking-System",title:"Banking system",desc:"A console-based banking app in Java that demonstrates object-oriented programming: savings and current accounts, deposits, withdrawals, fund transfers, statements, monthly interest, and custom exception handling The project demonstrates the practical implementation of core Java concepts.",tags:["Java","OOP","Console app"],url:"https://github.com/NavneetSingh-98/Banking-System"}, ];
 export const WEB3FORMS_KEY = "35f9d26e-9987-439f-a8db-69684576f27c"; 
 export const RESUME = "/Navneet Resume.pdf";     
 
@@ -11,7 +11,7 @@ export const nav=["Home","About","Education","Skills","Projects","GitHub","Conta
 export const roles=["Java developer","React enthusiast","Problem solver","Lifelong learner"];
 export const skills=[
  {icon:"☕",name:"Java",level:98,note:"Classes, inheritance, polymorphism, exceptions"},
- {icon:"⚛️",name:"SpringBoot",level:80,note:"Ioc, maven, Spring Security, Rest APIs "},
+ {icon:"🌱",name:"SpringBoot",level:80,note:"Ioc, maven, Spring Security, Rest APIs "},
  {icon:"🟨",name:"React.js",level:82,note:"Components, hooks, and state"},
  {icon:"🎨",name:"HTML, CSS and Tailwind",level:88,note:"Responsive layouts and clean UI"},
  {icon:"✨",name:"Framer Motion",level:70,note:"Scroll, hover, and layout animations"},
