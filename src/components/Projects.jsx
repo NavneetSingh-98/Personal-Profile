@@ -104,7 +104,7 @@ export default function Projects({ gh }) {
                         );
                     })}
                 </div>
-
+                
             </div>
         </section>
     );

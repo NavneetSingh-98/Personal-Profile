@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+
 import { motion, AnimatePresence } from "framer-motion";
 import { hellos } from "../config";
 
@@ -60,7 +61,7 @@ export default function Intro({ done }) {
                             ease: "easeOut",
                         }}
                     >
-                        <span className="dot" />
+                        <span className="" />
                         {hellos[index]}
                     </motion.h1>
                 </AnimatePresence>
@@ -80,4 +81,6 @@ export default function Intro({ done }) {
             </div>
         </motion.div>
     );
+
+
 }

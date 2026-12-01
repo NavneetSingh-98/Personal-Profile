@@ -20,10 +20,14 @@ export default function App(){
   useEffect(()=>{document.documentElement.dataset.theme=dark?"dark":"light";localStorage.setItem("theme",dark?"dark":"light");},[dark]);
   useEffect(()=>{document.body.style.overflow=intro?"hidden":"";},[intro]);
   return(<>
+  
     <AnimatePresence>{intro&&<Intro done={()=>setIntro(false)}/>}</AnimatePresence>
     <Particles/>
     <Navbar dark={dark} setDark={setDark}/>
-    <main><Hero/><About/><Education/><Skills/><Projects gh={gh}/><GitHub gh={gh} dark={dark}/><Contact/></main>
+     
+    <main><Hero/><About/><Education/><Skills/><Projects gh={gh}/><GitHub gh={gh} dark={dark}/><Contact/> </main>
+    
     <footer className="mut">© {new Date().getFullYear()} Navneet. Built with React and Framer Motion.</footer>
+          
   </>);
 }
