@@ -4,7 +4,7 @@ export const FEATURED=[
  {name:"Project-Management",title:"Project Management",desc:"A full-stack Project Management Web Application designed to simplify project planning, team collaboration, task management, and workspace organization The platform allows users to create and manage workspaces, organize projects, assign tasks to team members, track project progress, and collaborate efficiently through a centralized dashboard..",tags:["React","Express","Clerk","Inngest","Neon", "Nodemailer"],url:"https://github.com/NavneetSingh-98/Project-Management-",  liveUrl:"https://project-management-8x85.vercel.app/"},
  {name:"Personal-Profile",title:"Personal Portfolio",desc:"A modern and responsive personal portfolio website. Clean minimalist and visually appealing design built with React.js, featuring smooth animations, interactive UI, project showcases, GitHub integration, an AI-powered assistant, and a contact form. Designed to showcase my skills, projects, and journey as a Backend Java Developer.",tags:["React","Tailwind css","Javascript"],url:"https://github.com/NavneetSingh-98/Personal-Profile" , liveUrl: "https://personal-profile-theta-sable.vercel.app/" }];
 export const WEB3FORMS_KEY = "35f9d26e-9987-439f-a8db-69684576f27c"; 
-export const RESUME = "/Navneet Kumar Resume.pdf";     
+export const RESUME = "/Navneet Resume.pdf";     
 
 export const hellos=["Hello","Hola","Bonjour","こんにちは","Ciao","안녕하세요","Ola","Hallo","नमस्ते"];
 export const nav=["Home","About","Education","Skills","Projects","GitHub","Contact"];
